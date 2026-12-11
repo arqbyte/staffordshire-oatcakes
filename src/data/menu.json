@@ -1,0 +1,268 @@
+
+{
+  "categories": [
+    {
+      "id": "hot-drinks",
+      "name": "Hot Drinks",
+      "description": "Freshly prepared coffee and warming favourites.",
+      "items": [
+        {
+          "id": "flat-white",
+          "name": "Flat White",
+          "description": "Double espresso blended with smooth steamed milk.",
+          "price": 3.20,
+          "image": "/images/coffee/flat-white.webp",
+          "available": true,
+          "customisable": true,
+          "options": {
+            "sizes": [
+              { "name": "Regular", "price": 0 },
+              { "name": "Large", "price": 0.50 }
+            ],
+            "milks": [
+              { "name": "Whole Milk", "price": 0 },
+              { "name": "Oat Milk", "price": 0.40 },
+              { "name": "Soya Milk", "price": 0.40 },
+              { "name": "Almond Milk", "price": 0.40 }
+            ],
+            "syrups": [
+              { "name": "Vanilla", "price": 0.50 },
+              { "name": "Caramel", "price": 0.50 },
+              { "name": "Hazelnut", "price": 0.50 }
+            ]
+          }
+        },
+        {
+          "id": "latte",
+          "name": "Latte",
+          "description": "Espresso with creamy steamed milk and a light foam.",
+          "price": 3.40,
+          "image": "/images/coffee/latte.webp",
+          "available": true,
+          "customisable": true,
+          "options": {
+            "sizes": [
+              { "name": "Regular", "price": 0 },
+              { "name": "Large", "price": 0.50 }
+            ],
+            "milks": [
+              { "name": "Whole Milk", "price": 0 },
+              { "name": "Oat Milk", "price": 0.40 },
+              { "name": "Soya Milk", "price": 0.40 },
+              { "name": "Almond Milk", "price": 0.40 }
+            ],
+            "syrups": [
+              { "name": "Vanilla", "price": 0.50 },
+              { "name": "Caramel", "price": 0.50 },
+              { "name": "Hazelnut", "price": 0.50 }
+            ]
+          }
+        },
+        {
+          "id": "cappuccino",
+          "name": "Cappuccino",
+          "description": "Rich espresso topped with steamed milk and frothy foam.",
+          "price": 3.30,
+          "image": "/images/coffee/cappuccino.webp",
+          "available": true,
+          "customisable": true,
+          "options": {
+            "sizes": [
+              { "name": "Regular", "price": 0 },
+              { "name": "Large", "price": 0.50 }
+            ],
+            "milks": [
+              { "name": "Whole Milk", "price": 0 },
+              { "name": "Oat Milk", "price": 0.40 },
+              { "name": "Soya Milk", "price": 0.40 }
+            ],
+            "syrups": [
+              { "name": "Vanilla", "price": 0.50 },
+              { "name": "Caramel", "price": 0.50 }
+            ]
+          }
+        },
+        {
+          "id": "hot-chocolate",
+          "name": "Hot Chocolate",
+          "description": "Rich chocolate blended with warm milk and topped with chocolate dust.",
+          "price": 3.50,
+          "image": "/images/coffee/hot-chocolate.webp",
+          "available": true,
+          "customisable": true,
+          "options": {
+            "sizes": [
+              { "name": "Regular", "price": 0 },
+              { "name": "Large", "price": 0.50 }
+            ],
+            "milks": [
+              { "name": "Whole Milk", "price": 0 },
+              { "name": "Oat Milk", "price": 0.40 },
+              { "name": "Soya Milk", "price": 0.40 }
+            ],
+            "syrups": [
+              { "name": "Vanilla", "price": 0.50 },
+              { "name": "Caramel", "price": 0.50 }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "cold-drinks",
+      "name": "Cold Drinks",
+      "description": "Refreshing drinks for warmer days.",
+      "items": [
+        {
+          "id": "iced-latte",
+          "name": "Iced Latte",
+          "description": "Espresso poured over chilled milk and ice.",
+          "price": 3.60,
+          "image": "/images/coffee/iced-latte.webp",
+          "available": true,
+          "customisable": true,
+          "options": {
+            "sizes": [
+              { "name": "Regular", "price": 0 },
+              { "name": "Large", "price": 0.60 }
+            ],
+            "milks": [
+              { "name": "Whole Milk", "price": 0 },
+              { "name": "Oat Milk", "price": 0.40 },
+              { "name": "Soya Milk", "price": 0.40 }
+            ],
+            "syrups": [
+              { "name": "Vanilla", "price": 0.50 },
+              { "name": "Caramel", "price": 0.50 },
+              { "name": "Hazelnut", "price": 0.50 }
+            ]
+          }
+        },
+        {
+          "id": "iced-mocha",
+          "name": "Iced Mocha",
+          "description": "Chilled espresso, chocolate and milk served over ice.",
+          "price": 3.90,
+          "image": "/images/coffee/iced-mocha.webp",
+          "available": true,
+          "customisable": true,
+          "options": {
+            "sizes": [
+              { "name": "Regular", "price": 0 },
+              { "name": "Large", "price": 0.60 }
+            ],
+            "milks": [
+              { "name": "Whole Milk", "price": 0 },
+              { "name": "Oat Milk", "price": 0.40 },
+              { "name": "Soya Milk", "price": 0.40 }
+            ],
+            "syrups": [
+              { "name": "Vanilla", "price": 0.50 },
+              { "name": "Caramel", "price": 0.50 }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "oatcakes",
+      "name": "Staffordshire Oatcakes",
+      "description": "A local favourite, freshly prepared with delicious fillings.",
+      "items": [
+        {
+          "id": "cheese-oatcake",
+          "name": "Cheese Oatcake",
+          "description": "Traditional Staffordshire oatcake filled with melted cheddar.",
+          "price": 3.50,
+          "image": "/images/oatcakes/cheese-oatcake.webp",
+          "available": true,
+          "customisable": true,
+          "options": {
+            "sizes": [
+              { "name": "Single", "price": 0 },
+              { "name": "Double", "price": 2.50 }
+            ],
+            "toppings": [
+              { "name": "Extra Cheese", "price": 0.70 },
+              { "name": "Mushrooms", "price": 0.60 },
+              { "name": "Tomatoes", "price": 0.50 }
+            ]
+          }
+        },
+        {
+          "id": "bacon-oatcake",
+          "name": "Bacon & Cheese Oatcake",
+          "description": "Crispy bacon and melted cheddar in a freshly warmed oatcake.",
+          "price": 4.50,
+          "image": "/images/oatcakes/bacon-oatcake.webp",
+          "available": true,
+          "customisable": true,
+          "options": {
+            "sizes": [
+              { "name": "Single", "price": 0 },
+              { "name": "Double", "price": 2.50 }
+            ],
+            "toppings": [
+              { "name": "Extra Cheese", "price": 0.70 },
+              { "name": "Mushrooms", "price": 0.60 },
+              { "name": "Tomatoes", "price": 0.50 }
+            ]
+          }
+        },
+        {
+          "id": "sausage-oatcake",
+          "name": "Sausage Oatcake",
+          "description": "A hearty oatcake filled with locally inspired breakfast sausage.",
+          "price": 4.20,
+          "image": "/images/oatcakes/sausage-oatcake.webp",
+          "available": true,
+          "customisable": true,
+          "options": {
+            "sizes": [
+              { "name": "Single", "price": 0 },
+              { "name": "Double", "price": 2.50 }
+            ],
+            "toppings": [
+              { "name": "Extra Cheese", "price": 0.70 },
+              { "name": "Mushrooms", "price": 0.60 }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "sweet-treats",
+      "name": "Sweet Treats",
+      "description": "Something sweet to enjoy with your coffee.",
+      "items": [
+        {
+          "id": "chocolate-brownie",
+          "name": "Chocolate Brownie",
+          "description": "Rich chocolate brownie with a soft, fudgy centre.",
+          "price": 2.80,
+          "image": "/images/desserts/brownie.webp",
+          "available": true,
+          "customisable": false
+        },
+        {
+          "id": "carrot-cake",
+          "name": "Carrot Cake",
+          "description": "Moist spiced carrot cake finished with cream cheese icing.",
+          "price": 3.20,
+          "image": "/images/desserts/carrot-cake.webp",
+          "available": true,
+          "customisable": false
+        },
+        {
+          "id": "blueberry-muffin",
+          "name": "Blueberry Muffin",
+          "description": "Soft baked muffin filled with juicy blueberries.",
+          "price": 2.60,
+          "image": "/images/desserts/blueberry-muffin.webp",
+          "available": true,
+          "customisable": false
+        }
+      ]
+    }
+  ]
+}

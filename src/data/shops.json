@@ -1,0 +1,106 @@
+
+{
+  "business": {
+    "name": "The Caffeinated Oatcake",
+    "description": "Your local stop for freshly brewed coffee, traditional Staffordshire oatcakes and sweet treats.",
+    "area": "Stoke-on-Trent",
+    "currency": "GBP"
+  },
+  "shops": [
+    {
+      "id": "hanley",
+      "name": "Hanley",
+      "branchName": "Hanley Coffee House",
+      "address": {
+        "street": "Example Street",
+        "town": "Hanley",
+        "city": "Stoke-on-Trent",
+        "postcode": "ST1 1AA"
+      },
+      "coordinates": {
+        "latitude": 53.0245,
+        "longitude": -2.1794
+      },
+      "openingHours": {
+        "monday": "07:30 - 17:00",
+        "tuesday": "07:30 - 17:00",
+        "wednesday": "07:30 - 17:00",
+        "thursday": "07:30 - 17:00",
+        "friday": "07:30 - 17:30",
+        "saturday": "08:00 - 17:00",
+        "sunday": "09:00 - 15:00"
+      },
+      "phone": "01782 000001",
+      "facilities": [
+        "Takeaway",
+        "Seating",
+        "Wi-Fi"
+      ],
+      "image": "/images/shops/hanley.webp",
+      "available": true
+    },
+    {
+      "id": "newcastle",
+      "name": "Newcastle-under-Lyme",
+      "branchName": "Newcastle Coffee House",
+      "address": {
+        "street": "Example Road",
+        "town": "Newcastle-under-Lyme",
+        "city": "Newcastle-under-Lyme",
+        "postcode": "ST5 1AA"
+      },
+      "coordinates": {
+        "latitude": 53.0127,
+        "longitude": -2.2276
+      },
+      "openingHours": {
+        "monday": "07:30 - 17:00",
+        "tuesday": "07:30 - 17:00",
+        "wednesday": "07:30 - 17:00",
+        "thursday": "07:30 - 17:00",
+        "friday": "07:30 - 17:30",
+        "saturday": "08:00 - 17:00",
+        "sunday": "09:00 - 15:00"
+      },
+      "phone": "01782 000002",
+      "facilities": [
+        "Takeaway",
+        "Seating",
+        "Wi-Fi"
+      ],
+      "image": "/images/shops/newcastle.webp",
+      "available": true
+    },
+    {
+      "id": "longton",
+      "name": "Longton",
+      "branchName": "Longton Coffee House",
+      "address": {
+        "street": "Example Avenue",
+        "town": "Longton",
+        "city": "Stoke-on-Trent",
+        "postcode": "ST3 1AA"
+      },
+      "coordinates": {
+        "latitude": 52.9895,
+        "longitude": -2.1328
+      },
+      "openingHours": {
+        "monday": "07:30 - 17:00",
+        "tuesday": "07:30 - 17:00",
+        "wednesday": "07:30 - 17:00",
+        "thursday": "07:30 - 17:00",
+        "friday": "07:30 - 17:30",
+        "saturday": "08:00 - 17:00",
+        "sunday": "09:00 - 15:00"
+      },
+      "phone": "01782 000003",
+      "facilities": [
+        "Takeaway",
+        "Seating"
+      ],
+      "image": "/images/shops/longton.webp",
+      "available": true
+    }
+  ]
+}
